@@ -1,0 +1,52 @@
+header {
+  padding-block: 32px;
+}
+
+header .container {
+  display: flex;
+  justify-content: space-between;
+}
+
+#profile {
+  display: flex;
+  gap: 32px
+}
+
+#profile > div {
+  max-width: 384px;
+}
+
+#profile img {
+  width: 176px;
+  height: 176px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+#profile h1 {
+  font: var(--font-lg);
+  color: var(--text-color-primary);
+  margin-bottom: 8px;
+}
+
+#profile p {
+  font: var(--font-md);
+  color: var(--text-color-secondary);
+}
+
+#info-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+
+  width: 280px;
+}
+
+#info-list li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+}
